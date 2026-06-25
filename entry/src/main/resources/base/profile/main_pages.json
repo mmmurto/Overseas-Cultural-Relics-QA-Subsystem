@@ -1,5 +1,11 @@
 {
   "src": [
-    "pages/Index"
+    "pages/Index",
+    "pages/Catalog",
+    "pages/Search",
+    "pages/Museum",
+    "pages/Statistics",
+    "pages/About",
+    "pages/Favorites"
   ]
 }
